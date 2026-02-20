@@ -1,5 +1,28 @@
 <html>
-<body>
-<h2>Hello World!</h2>
-</body>
+<head>
+        <style>
+
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+        }
+
+        body {
+            display: table;
+        }
+
+        .my-block {
+            text-align: center;
+            display: table-cell;
+            vertical-align: middle;
+        }
+        </style>
+    </head>
+    <body>
+    <div class="my-block">
+       <h2>Hello World!</h2>
+    </div>
+    </body>
 </html>
